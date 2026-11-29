@@ -104,3 +104,6 @@
 
 - 주제: GitHub Flow, rebase와 force push를 하는 이유
 - 영상 URL: https://www.youtube.com/shorts/29lWxhgdbdA
+
+- 주제: 동적 계획법(DP), 계단 오르기와 메모장으로 이해하기
+- 영상 URL: https://www.youtube.com/shorts/85kOw8nyz-8
