@@ -107,3 +107,6 @@
 
 - 주제: 동적 계획법(DP), 계단 오르기와 메모장으로 이해하기
 - 영상 URL: https://www.youtube.com/shorts/85kOw8nyz-8
+
+- 주제: 그리디 알고리즘, 뷔페 고르기와 거스름돈으로 이해하기
+- 영상 URL: https://www.youtube.com/shorts/gko-v9qLHYM
