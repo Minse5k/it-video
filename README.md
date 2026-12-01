@@ -110,3 +110,6 @@
 
 - 주제: 그리디 알고리즘, 뷔페 고르기와 거스름돈으로 이해하기
 - 영상 URL: https://www.youtube.com/shorts/gko-v9qLHYM
+
+- 주제: Remotion, 말로 주문하고 데이터로 찍어 내는 영상 공장
+- 영상 URL: https://www.youtube.com/shorts/tVT0t6WV6jo
