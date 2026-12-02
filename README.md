@@ -113,3 +113,6 @@
 
 - 주제: Remotion, 말로 주문하고 데이터로 찍어 내는 영상 공장
 - 영상 URL: https://www.youtube.com/shorts/tVT0t6WV6jo
+
+- 주제: 쿠버네티스, 에어컨 온도 설정과 대표번호로 이해하기
+- 영상 URL: https://www.youtube.com/shorts/TP8UBeK2-m8
