@@ -116,3 +116,6 @@
 
 - 주제: 쿠버네티스, 에어컨 온도 설정과 대표번호로 이해하기
 - 영상 URL: https://www.youtube.com/shorts/TP8UBeK2-m8
+
+- 주제: 비관적 락과 낙관적 락, 탈의실과 공유 문서로 이해하기
+- 영상 URL: https://www.youtube.com/shorts/W-tydSjgYBc
