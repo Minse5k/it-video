@@ -119,3 +119,6 @@
 
 - 주제: 비관적 락과 낙관적 락, 탈의실과 공유 문서로 이해하기
 - 영상 URL: https://www.youtube.com/shorts/W-tydSjgYBc
+
+- 주제: Lower bound와 Upper bound, 키 순서 줄로 이해하기
+- 영상 URL: https://www.youtube.com/shorts/ieV2QXfVSZY
