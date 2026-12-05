@@ -122,3 +122,6 @@
 
 - 주제: Lower bound와 Upper bound, 키 순서 줄로 이해하기
 - 영상 URL: https://www.youtube.com/shorts/ieV2QXfVSZY
+
+- 주제: Soft delete와 Hard delete, 휴지통과 파쇄기로 이해하기
+- 영상 URL: https://www.youtube.com/shorts/evBg3Rd4j-o
