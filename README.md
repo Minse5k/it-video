@@ -125,3 +125,6 @@
 
 - 주제: Soft delete와 Hard delete, 휴지통과 파쇄기로 이해하기
 - 영상 URL: https://www.youtube.com/shorts/evBg3Rd4j-o
+
+- 주제: DDD, 쇼핑몰 부서와 택배 상자로 이해하기
+- 영상 URL: https://www.youtube.com/shorts/x-epVpv179Y
