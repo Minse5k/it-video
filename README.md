@@ -128,3 +128,6 @@
 
 - 주제: DDD, 쇼핑몰 부서와 택배 상자로 이해하기
 - 영상 URL: https://www.youtube.com/shorts/x-epVpv179Y
+
+- 주제: TDD, 자판기로 이해하는 빨강·초록·정리
+- 영상 URL: https://www.youtube.com/shorts/6vGyi3SxAjc
