@@ -131,3 +131,12 @@
 
 - 주제: TDD, 자판기로 이해하는 빨강·초록·정리
 - 영상 URL: https://www.youtube.com/shorts/6vGyi3SxAjc
+
+- 주제: HttpOnly 쿠키, 소매치기 못 하는 팔찌로 이해하기
+- 영상 URL: https://www.youtube.com/shorts/RZ7FNDftfDA
+
+- 주제: XSS, 로봇 직원과 지시서로 이해하기
+- 영상 URL: https://www.youtube.com/shorts/rtdT0g_sCBQ
+
+- 주제: 쿠키, 놀이공원 팔찌로 이해하기
+- 영상 URL: https://www.youtube.com/shorts/6MuZAhrLs6E
