@@ -140,3 +140,6 @@
 
 - 주제: 쿠키, 놀이공원 팔찌로 이해하기
 - 영상 URL: https://www.youtube.com/shorts/6MuZAhrLs6E
+
+- 주제: JWT, 도장 찍힌 놀이공원 이용권으로 이해하기
+- 영상 URL: https://www.youtube.com/shorts/vnBVfjGLCF0
