@@ -143,3 +143,6 @@
 
 - 주제: JWT, 도장 찍힌 놀이공원 이용권으로 이해하기
 - 영상 URL: https://www.youtube.com/shorts/vnBVfjGLCF0
+
+- 주제: React Hook, 기억을 잃는 직원과 갈고리로 이해하기
+- 영상 URL: https://www.youtube.com/shorts/3lzel56kf7M
