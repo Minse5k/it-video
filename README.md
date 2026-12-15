@@ -146,3 +146,9 @@
 
 - 주제: React Hook, 기억을 잃는 직원과 갈고리로 이해하기
 - 영상 URL: https://www.youtube.com/shorts/3lzel56kf7M
+
+- 주제: openapi-typescript, 메뉴판과 자동 주문서로 이해하기
+- 영상 URL: https://www.youtube.com/shorts/jNJycpkh8Sk
+
+- 주제: 스프링 시큐리티 선언적 인가, 병원 출입 규칙으로 이해하기
+- 영상 URL: https://www.youtube.com/shorts/iy1Ysggwb_s
