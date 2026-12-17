@@ -152,3 +152,6 @@
 
 - 주제: 스프링 시큐리티 선언적 인가, 병원 출입 규칙으로 이해하기
 - 영상 URL: https://www.youtube.com/shorts/iy1Ysggwb_s
+
+- 주제: GitHub Actions, 혼자 굽고 맛보는 자동 빵집으로 이해하기
+- 영상 URL: https://www.youtube.com/shorts/qSrE8N5QJ2g
