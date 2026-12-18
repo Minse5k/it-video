@@ -155,3 +155,6 @@
 
 - 주제: GitHub Actions, 혼자 굽고 맛보는 자동 빵집으로 이해하기
 - 영상 URL: https://www.youtube.com/shorts/qSrE8N5QJ2g
+
+- 주제: B-Tree, 백 갈래 도서관 안내판으로 이해하기
+- 영상 URL: https://www.youtube.com/shorts/YYDy2LBj964
