@@ -158,3 +158,6 @@
 
 - 주제: B-Tree, 백 갈래 도서관 안내판으로 이해하기
 - 영상 URL: https://www.youtube.com/shorts/YYDy2LBj964
+
+- 주제: Orca, AI 에이전트들의 관제탑으로 이해하기
+- 영상 URL: https://www.youtube.com/shorts/ObupFrITpQc
