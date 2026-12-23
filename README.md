@@ -161,3 +161,6 @@
 
 - 주제: Orca, AI 에이전트들의 관제탑으로 이해하기
 - 영상 URL: https://www.youtube.com/shorts/ObupFrITpQc
+
+- 주제: Claude Opus 5.6, 월급 그대로 더 꼼꼼해진 베테랑으로 이해하기
+- 영상 URL: https://www.youtube.com/shorts/W5Vbse3Pfuo
