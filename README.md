@@ -164,3 +164,6 @@
 
 - 주제: Claude Opus 5.6, 월급 그대로 더 꼼꼼해진 베테랑으로 이해하기
 - 영상 URL: https://www.youtube.com/shorts/W5Vbse3Pfuo
+
+- 주제: OSI 7계층, 데이터 택배 7단계로 이해하기
+- 영상 URL: https://www.youtube.com/shorts/PMBXHqX6JNo
