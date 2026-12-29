@@ -167,3 +167,6 @@
 
 - 주제: OSI 7계층, 데이터 택배 7단계로 이해하기
 - 영상 URL: https://www.youtube.com/shorts/PMBXHqX6JNo
+
+- 주제: Function Calling, 쪽지로 부탁하는 AI로 이해하기
+- 영상 URL: https://www.youtube.com/shorts/vVdrObf1ZC0
