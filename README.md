@@ -170,3 +170,6 @@
 
 - 주제: Function Calling, 쪽지로 부탁하는 AI로 이해하기
 - 영상 URL: https://www.youtube.com/shorts/vVdrObf1ZC0
+
+- 주제: Redis 캐시 전략, 가게 장부와 메모지로 이해하기
+- 영상 URL: https://www.youtube.com/shorts/QCPnHnTfHP4
